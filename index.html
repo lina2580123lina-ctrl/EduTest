@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EduTest — платформа для перевірки знань">
+    <title>EduTest — Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <a class="logo" href="#" onclick="showHome()">EduTest<span>.</span></a>
+
+    <nav>
+        <a href="#" onclick="showHome()">Головна</a>
+        <a href="#subjects">Предмети</a>
+        <a href="#about">Про платформу</a>
+    </nav>
+
+    <button class="header-btn" onclick="showTests()">Почати тест</button>
+</header>
+
+<main>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="eyebrow">
+                <span class="dot"></span>
+                YOUR KNOWLEDGE MATTERS
+            </div>
+
+            <h1>
+                Твої знання —<br>
+                <span>твоя перевага.</span>
+            </h1>
+
+            <p>
+                Перевіряй свої знання, розвивай навички
+                та досягай нових результатів разом з EduTest.
+            </p>
+
+            <button class="primary-btn" onclick="showTests()">
+                Почати навчання <span>→</span>
+            </button>
+
+            <div class="hero-note">
+                <span>✦</span> English & Mathematics
+            </div>
+        </div>
+
+        <div class="hero-decoration">
+            <div class="decoration-card">
+                <div class="decoration-top">
+                    <span>YOUR PROGRESS</span>
+                    <span>✦</span>
+                </div>
+                <div class="progress-number">100%</div>
+                <div class="progress-line">
+                    <div></div>
+                </div>
+                <p>Можливості починаються з навчання.</p>
+                <div class="decoration-bottom">
+                    <span>ENGLISH</span>
+                    <span>MATHEMATICS</span>
+                </div>
+            </div>
+            <div class="floating-star">✳</div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div>
+            <strong>02</strong>
+            <span>Навчальні предмети</span>
+        </div>
+        <div>
+            <strong>∞</strong>
+            <span>Можливості розвитку</span>
+        </div>
+        <div>
+            <strong>01</strong>
+            <span>Твій наступний крок</span>
+        </div>
+    </section>
+
+    <section class="subjects section" id="subjects">
+        <div class="section-heading">
+            <div>
+                <div class="eyebrow">CHOOSE YOUR SUBJECT</div>
+                <h2>Обери свій предмет<span>.</span></h2>
+            </div>
+            <p>Почни з того, що хочеш покращити сьогодні.</p>
+        </div>
+
+        <div class="subject-grid">
+            <article class="subject-card english-card">
+                <div class="card-top">
+                    <span class="subject-tag">LANGUAGE</span>
+                    <span class="card-symbol">A+</span>
+                </div>
+                <div class="subject-icon">EN</div>
+                <h3>English</h3>
+                <p>Grammar, vocabulary, reading та Use of English.</p>
+                <div class="card-bottom">
+                    <span>Перевір свої знання</span>
+                    <button onclick="startTest('english')">→</button>
+                </div>
+            </article>
+
+            <article class="subject-card math-card">
+                <div class="card-top">
+                    <span class="subject-tag">SCIENCE</span>
+                    <span class="card-symbol">∑</span>
+                </div>
+                <div class="subject-icon">M</div>
+                <h3>Mathematics</h3>
+                <p>Algebra, geometry, equations та functions.</p>
+                <div class="card-bottom">
+                    <span>Перевір свої знання</span>
+                    <button onclick="startTest('math')">→</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="about section" id="about">
+        <div class="about-mark">E.</div>
+        <div>
+            <div class="eyebrow">ABOUT EDUTEST</div>
+            <h2>Навчання, яке має значення.</h2>
+            <p>
+                EduTest — платформа для учнів та вчителів,
+                створена для зручної перевірки знань.
+                Тут кожен результат — це можливість стати кращим.
+            </p>
+        </div>
+    </section>
+
+    <section class="test-area section hidden" id="testArea">
+        <div class="test-header">
+            <button class="back-btn" onclick="showHome()">← На головну</button>
+            <span class="test-label" id="testSubject">ENGLISH</span>
+        </div>
+
+        <div class="test-progress">
+            <div id="progressBar"></div>
+        </div>
+
+        <div id="testContent"></div>
+    </section>
+
+</main>
+
+<footer>
+    <a class="logo" href="#" onclick="showHome()">EduTest<span>.</span></a>
+    <p>Learn more. Achieve more.</p>
+    <span>© 2026 EduTest</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
